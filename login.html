@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Login - HomePro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="menu-btn" onclick="window.location.href='index.html'">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="logo">
+                    <span class="logo-text">Login</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content auth-container">
+            <div class="auth-logo">
+                <div class="logo-large">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">HomePro</span>
+                </div>
+                <p class="tagline">Professional Home Services at Your Doorstep</p>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="input-group">
+                        <span class="input-prefix">+91</span>
+                        <input type="tel" id="phone" placeholder="Enter 10-digit mobile number" maxlength="10" required>
+                    </div>
+                </div>
+
+                <button type="button" class="btn primary btn-block" id="sendOTPBtn">
+                    Send OTP
+                </button>
+
+                <div class="form-group" id="otpGroup" style="display: none;">
+                    <label for="otp">Enter OTP</label>
+                    <div class="otp-input">
+                        <input type="text" maxlength="1" class="otp-digit">
+                        <input type="text" maxlength="1" class="otp-digit">
+                        <input type="text" maxlength="1" class="otp-digit">
+                        <input type="text" maxlength="1" class="otp-digit">
+                        <input type="text" maxlength="1" class="otp-digit">
+                        <input type="text" maxlength="1" class="otp-digit">
+                    </div>
+                    <p class="otp-timer" id="otpTimer">Resend OTP in <span id="countdown">60</span>s</p>
+                </div>
+
+                <button type="submit" class="btn primary btn-block" id="loginBtn" style="display: none;">
+                    Login
+                </button>
+
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+                <button type="button" class="btn google-btn">
+                    <i class="fab fa-google"></i> Continue with Google
+                </button>
+
+                <p class="terms-text">
+                    By continuing, you agree to our
+                    <a href="terms.html">Terms & Conditions</a> and
+                    <a href="privacy.html">Privacy Policy</a>
+                </p>
+            </form>
+
+            <div class="auth-footer">
+                <p>New to HomePro? <a href="register.html">Create Account</a></p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

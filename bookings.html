@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>My Bookings - HomePro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="menu-btn" onclick="window.location.href='index.html'">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="logo">
+                    <span class="logo-text">My Bookings</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Booking Filters -->
+            <div class="booking-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Upcoming</button>
+                <button class="filter-btn">Completed</button>
+                <button class="filter-btn">Cancelled</button>
+            </div>
+
+            <!-- Bookings List -->
+            <div class="bookings-list" id="bookingsList">
+                <div class="booking-card">
+                    <div class="booking-header">
+                        <span class="booking-id">#BK123456</span>
+                        <span class="booking-status confirmed">CONFIRMED</span>
+                    </div>
+                    <div class="booking-details">
+                        <div class="service-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="service-info">
+                            <h4>Electrical Repair</h4>
+                            <p><i class="fas fa-calendar"></i> Today, 2:00 PM - 4:00 PM</p>
+                            <p><i class="fas fa-user"></i> Rajesh Kumar (⭐ 4.8)</p>
+                        </div>
+                    </div>
+                    <div class="booking-footer">
+                        <span class="booking-price">₹ 850</span>
+                        <button class="btn secondary">View Details</button>
+                        <button class="btn primary">Track</button>
+                    </div>
+                </div>
+
+                <div class="booking-card">
+                    <div class="booking-header">
+                        <span class="booking-id">#BK123455</span>
+                        <span class="booking-status completed">COMPLETED</span>
+                    </div>
+                    <div class="booking-details">
+                        <div class="service-icon">
+                            <i class="fas fa-faucet"></i>
+                        </div>
+                        <div class="service-info">
+                            <h4>Plumbing Service</h4>
+                            <p><i class="fas fa-calendar"></i> Yesterday, 11:00 AM</p>
+                            <p><i class="fas fa-user"></i> Sunita Patel (⭐ 4.9)</p>
+                        </div>
+                    </div>
+                    <div class="booking-footer">
+                        <span class="booking-price">₹ 650</span>
+                        <button class="btn secondary">View Invoice</button>
+                        <button class="btn primary">Rate Service</button>
+                    </div>
+                </div>
+
+                <div class="booking-card">
+                    <div class="booking-header">
+                        <span class="booking-id">#BK123454</span>
+                        <span class="booking-status assigned">TECH_ASSIGNED</span>
+                    </div>
+                    <div class="booking-details">
+                        <div class="service-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <div class="service-info">
+                            <h4>AC Servicing</h4>
+                            <p><i class="fas fa-calendar"></i> Tomorrow, 10:00 AM</p>
+                            <p><i class="fas fa-user"></i> Arun Sharma (⭐ 4.7)</p>
+                        </div>
+                    </div>
+                    <div class="booking-footer">
+                        <span class="booking-price">₹ 1200</span>
+                        <button class="btn secondary">Reschedule</button>
+                        <button class="btn primary">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="bookings.html" class="nav-item active">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Bookings</span>
+            </a>
+            <a href="track.html" class="nav-item">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>Track</span>
+            </a>
+            <a href="profile.html" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

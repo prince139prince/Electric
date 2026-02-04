@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HomePro - Professional Home Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-left">
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">HomePro</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="icon-btn" id="notificationBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <button class="icon-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Side Navigation -->
+        <nav class="side-nav" id="sideNav">
+            <div class="nav-header">
+                <div class="user-profile">
+                    <div class="avatar">U</div>
+                    <div class="user-info">
+                        <h4>Guest User</h4>
+                        <p>Login to access features</p>
+                    </div>
+                </div>
+                <button class="close-btn" id="closeNavBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="bookings.html"><i class="fas fa-calendar-check"></i> My Bookings</a></li>
+                <li><a href="#"><i class="fas fa-heart"></i> Favorites</a></li>
+                <li><a href="#"><i class="fas fa-wallet"></i> Wallet</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="#"><i class="fas fa-question-circle"></i> Help & Support</a></li>
+                <li><a href="terms.html"><i class="fas fa-file-contract"></i> Terms & Conditions</a></li>
+            </ul>
+        </nav>
+        <div class="nav-overlay" id="navOverlay"></div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Location Selector -->
+            <section class="location-section">
+                <div class="location-selector">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="location-info">
+                        <span class="current-location" id="currentLocation">Detecting location...</span>
+                        <span class="change-location" id="changeLocationBtn">Change</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Service Categories -->
+            <section class="services-section">
+                <h2 class="section-title">Professional Services</h2>
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Services loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Promotional Banners -->
+            <section class="banners-section">
+                <div class="banner-slider">
+                    <div class="banner active" id="banner1">
+                        <h3>Flat 20% Off</h3>
+                        <p>On first booking</p>
+                    </div>
+                    <div class="banner" id="banner2">
+                        <h3>Monthly Maintenance</h3>
+                        <p>Save up to 30%</p>
+                    </div>
+                    <div class="banner" id="banner3">
+                        <h3>Emergency Services</h3>
+                        <p>Available 24x7</p>
+                    </div>
+                </div>
+                <div class="banner-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </section>
+
+            <!-- Featured Technicians -->
+            <section class="featured-section">
+                <h2 class="section-title">Top Rated Professionals</h2>
+                <div class="technicians-list">
+                    <div class="technician-card">
+                        <div class="tech-avatar">R</div>
+                        <h4>Rajesh Kumar</h4>
+                        <p>⭐ 4.8 (250+ jobs)</p>
+                        <span class="tech-skill">Electrician</span>
+                    </div>
+                    <div class="technician-card">
+                        <div class="tech-avatar">S</div>
+                        <h4>Sunita Patel</h4>
+                        <p>⭐ 4.9 (180+ jobs)</p>
+                        <span class="tech-skill">Plumber</span>
+                    </div>
+                    <div class="technician-card">
+                        <div class="tech-avatar">A</div>
+                        <h4>Arun Sharma</h4>
+                        <p>⭐ 4.7 (320+ jobs)</p>
+                        <span class="tech-skill">AC Repair</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="bookings.html" class="nav-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Bookings</span>
+            </a>
+            <a href="track.html" class="nav-item">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>Track</span>
+            </a>
+            <a href="profile.html" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+
+        <!-- Notifications Panel -->
+        <div class="notifications-panel" id="notificationsPanel">
+            <div class="panel-header">
+                <h3>Notifications</h3>
+                <button class="close-btn" id="closeNotificationsBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="notifications-list">
+                <div class="notification-item unread">
+                    <i class="fas fa-bolt"></i>
+                    <div class="notification-content">
+                        <p>Your electrician is on the way</p>
+                        <span class="time">10 min ago</span>
+                    </div>
+                </div>
+                <div class="notification-item">
+                    <i class="fas fa-wallet"></i>
+                    <div class="notification-content">
+                        <p>Payment received for booking #12345</p>
+                        <span class="time">2 hours ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

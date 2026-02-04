@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - HomePro</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="admin-logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">HomePro Admin</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-check"></i> Bookings</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Users</a></li>
+                    <li><a href="#"><i class="fas fa-user-cog"></i> Technicians</a></li>
+                    <li><a href="#"><i class="fas fa-rupee-sign"></i> Payments</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Services</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                    <li><a href="#"><i class="fas fa-sliders-h"></i> Settings</a></li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+                    <div class="admin-info">
+                        <h4>Admin User</h4>
+                        <p>Super Administrator</p>
+                    </div>
+                </div>
+                <button class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- Top Bar -->
+            <header class="admin-header">
+                <div class="header-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search bookings, users, technicians...">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">5</span>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-cog"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Stats -->
+            <section class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon total-bookings">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>1,247</h3>
+                        <p>Total Bookings</p>
+                    </div>
+                    <div class="stat-trend up">+12%</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon active-tech">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>48</h3>
+                        <p>Active Technicians</p>
+                    </div>
+                    <div class="stat-trend up">+5%</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon revenue">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>₹ 2,84,560</h3>
+                        <p>Revenue (Today)</p>
+                    </div>
+                    <div class="stat-trend up">+18%</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon pending">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>23</h3>
+                        <p>Pending Assignments</p>
+                    </div>
+                    <div class="stat-trend down">-8%</div>
+                </div>
+            </section>
+
+            <!-- Recent Bookings -->
+            <section class="recent-bookings">
+                <div class="section-header">
+                    <h2>Recent Bookings</h2>
+                    <button class="btn primary">View All</button>
+                </div>
+                
+                <div class="bookings-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Customer</th>
+                                <th>Service</th>
+                                <th>Technician</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#BK123478</td>
+                                <td>Rahul Sharma</td>
+                                <td>Electrical Repair</td>
+                                <td>Rajesh Kumar</td>
+                                <td>₹ 850</td>
+                                <td><span class="status-badge confirmed">CONFIRMED</span></td>
+                                <td>
+                                    <button class="action-btn view"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK123477</td>
+                                <td>Priya Patel</td>
+                                <td>Plumbing</td>
+                                <td>Sunita Patel</td>
+                                <td>₹ 650</td>
+                                <td><span class="status-badge in-progress">IN_PROGRESS</span></td>
+                                <td>
+                                    <button class="action-btn view"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK123476</td>
+                                <td>Arun Verma</td>
+                                <td>AC Service</td>
+                                <td>Arun Sharma</td>
+                                <td>₹ 1200</td>
+                                <td><span class="status-badge completed">COMPLETED</span></td>
+                                <td>
+                                    <button class="action-btn view"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK123475</td>
+                                <td>Neha Singh</td>
+                                <td>Carpentry</td>
+                                <td>Mohan Das</td>
+                                <td>₹ 950</td>
+                                <td><span class="status-badge cancelled">CANCELLED</span></td>
+                                <td>
+                                    <button class="action-btn view"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn edit"><i class="fas fa-edit"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Technician Management -->
+            <section class="technician-management">
+                <div class="section-header">
+                    <h2>Technician Management</h2>
+                    <button class="btn primary">Add Technician</button>
+                </div>
+                
+                <div class="tech-cards">
+                    <div class="tech-card">
+                        <div class="tech-header">
+                            <div class="tech-avatar">RK</div>
+                            <div class="tech-info">
+                                <h4>Rajesh Kumar</h4>
+                                <p>⭐ 4.8 | 250+ jobs</p>
+                            </div>
+                        </div>
+                        <div class="tech-details">
+                            <p><i class="fas fa-bolt"></i> Electrician</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Delhi</p>
+                            <p><i class="fas fa-phone"></i> +91 98765XXXXX</p>
+                        </div>
+                        <div class="tech-status active">Active</div>
+                        <div class="tech-actions">
+                            <button class="btn small primary">Assign</button>
+                            <button class="btn small secondary">View</button>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-card">
+                        <div class="tech-header">
+                            <div class="tech-avatar">SP</div>
+                            <div class="tech-info">
+                                <h4>Sunita Patel</h4>
+                                <p>⭐ 4.9 | 180+ jobs</p>
+                            </div>
+                        </div>
+                        <div class="tech-details">
+                            <p><i class="fas fa-faucet"></i> Plumber</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Mumbai</p>
+                            <p><i class="fas fa-phone"></i> +91 98765XXXXX</p>
+                        </div>
+                        <div class="tech-status busy">Busy</div>
+                        <div class="tech-actions">
+                            <button class="btn small primary">Assign</button>
+                            <button class="btn small secondary">View</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
